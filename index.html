@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="VELORA NETWORK - عالمك يبدأ هنا">
+  <title>VELORA NETWORK</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+
+<header class="topbar">
+
+  <a class="brand" href="#" data-page="home">
+    <span class="brand-mark">V</span>
+    <span>VELORA<small>NETWORK</small></span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav id="mainNav">
+    <button class="nav-link active" data-page="home">الرئيسية</button>
+    <button class="nav-link" data-page="stats">إحصائيات اللاعبين</button>
+    <button class="nav-link" data-page="map">خريطة العالم</button>
+
+    <a class="nav-link"
+       href="https://m20429873-svg.github.io/Velorashop/store.html"
+       target="_blank" rel="noopener">المتجر</a>
+
+    <button class="nav-link" data-page="support">الدعم الفني</button>
+    <button class="nav-link" data-page="news">الأخبار</button>
+  </nav>
+
+  <button class="btn btn-outline" id="loginButton">
+    تسجيل الدخول
+  </button>
+
+</header>
+
+<main>
+
+<section class="page active" id="page-home">
+
+  <div class="hero wrap">
+
+    <div class="hero-copy">
+
+      <div class="eyebrow">
+        <span class="pulse"></span>
+        عالمك يبدأ من هنا
+      </div>
+
+      <h1>
+        اكتشف عالم<br>
+        <span class="gradient-text">VELORA</span>
+      </h1>
+
+      <p>
+        انضم إلى مجتمعنا، اصنع مغامرتك،
+        وكن جزءاً من عالم يتطور معك.
+      </p>
+
+      <div class="hero-actions">
+
+        <a class="btn btn-primary"
+           href="https://discord.gg/pv89H7QBm5"
+           target="_blank" rel="noopener">
+          انضم إلى Discord ↗
+        </a>
+
+        <button class="btn btn-outline" data-page="stats">
+          استكشف السيرفر
+        </button>
+
+      </div>
+
+      <div class="server-address">
+
+        <div>
+          <small>عنوان سيرفر Java و Bedrock</small>
+          <strong id="serverAddress">
+            velorabox.play.jumphosting.cloud
+          </strong>
+        </div>
+
+        <button class="copy-btn" id="copyAddress">
+          نسخ
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="hero-art">
+
+      <div class="orbit orbit-a"></div>
+      <div class="orbit orbit-b"></div>
+
+      <div class="hero-emblem">
+        <span>V</span>
+        <small>VELORA</small>
+      </div>
+
+      <div class="floating-tag tag-top">
+        ✦ عالم من الإبداع
+      </div>
+
+      <div class="floating-tag tag-bottom">
+        MINECRAFT COMMUNITY
+      </div>
+
+    </div>
+
+  </div>
+
+  <section class="wrap section">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">LIVE SERVER</span>
+        <h2>حالة السيرفر</h2>
+      </div>
+
+      <span class="live-pill">
+        <i></i> فحص مباشر
+      </span>
+    </div>
+
+    <div class="stats-grid">
+
+      <article class="glass stat-card">
+        <span class="stat-icon">◉</span>
+        <small>حالة Java</small>
+        <strong id="javaStatus">جارٍ الفحص...</strong>
+        <span class="muted" id="javaPlayers">يتم جلب البيانات</span>
+      </article>
+
+      <article class="glass stat-card">
+        <span class="stat-icon">♙</span>
+        <small>اللاعبون المتصلون</small>
+        <strong id="playerCount">—</strong>
+        <span class="muted">حسب آخر استجابة من الخدمة</span>
+      </article>
+
+      <article class="glass stat-card">
+        <span class="stat-icon">⌘</span>
+        <small>إصدار السيرفر</small>
+        <strong>Purpur 1.21</strong>
+        <span class="muted">Minecraft Java</span>
+      </article>
+
+    </div>
+
+  </section>
+
+  <section class="wrap section">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">EXPLORE VELORA</span>
+        <h2>كل ما تحتاجه في مكان واحد</h2>
+      </div>
+    </div>
+
+    <div class="feature-grid">
+
+      <button class="glass feature-card" data-page="stats">
+        <span>♜</span>
+        <h3>إحصائيات اللاعبين</h3>
+        <p>اكتشف المتصدرين وإنجازات المجتمع.</p>
+        <b>استكشف ←</b>
+      </button>
+
+      <button class="glass feature-card" data-page="map">
+        <span>⌖</span>
+        <h3>خريطة العالم</h3>
+        <p>تجول في عالم VELORA عبر الخريطة التفاعلية.</p>
+        <b>افتح الخريطة ←</b>
+      </button>
+
+      <a class="glass feature-card"
+         href="https://m20429873-svg.github.io/Velorashop/store.html"
+         target="_blank" rel="noopener">
+        <span>◇</span>
+        <h3>المتجر</h3>
+        <p>تعرّف على الرتب والمميزات المتاحة.</p>
+        <b>زيارة المتجر ←</b>
+      </a>
+
+      <button class="glass feature-card" data-page="support">
+        <span>✉</span>
+        <h3>الدعم الفني</h3>
+        <p>تواصل مع فريق الإدارة.</p>
+        <b>اطلب المساعدة ←</b>
+      </button>
+
+    </div>
+
+  </section>
+
+  <section class="wrap join-banner">
+    <div>
+      <span class="eyebrow">YOUR ADVENTURE STARTS NOW</span>
+      <h2>مستعد تدخل عالم VELORA؟</h2>
+      <p>انضم إلى مجتمعنا وابدأ مغامرتك اليوم.</p>
+    </div>
+
+    <a class="btn btn-primary"
+       href="https://discord.gg/pv89H7QBm5"
+       target="_blank" rel="noopener">
+      انضم للمجتمع ↗
+    </a>
+  </section>
+
+</section>
+
+<section class="page wrap subpage" id="page-stats">
+
+  <span class="eyebrow">COMMUNITY RANKING</span>
+  <h1>إحصائيات اللاعبين</h1>
+
+  <p class="lead">
+    اكتشف المتصدرين وإنجازات لاعبي VELORA.
+  </p>
+
+  <div class="glass empty-state">
+    <div class="empty-icon">♜</div>
+    <h2>لوحة المتصدرين قيد التجهيز</h2>
+    <p>
+      سنربطها ببيانات السيرفر لعرض القتلات ووقت اللعب
+      والأموال والترتيب بشكل حقيقي.
+    </p>
+  </div>
+
+</section>
+
+<section class="page wrap subpage" id="page-map">
+
+  <span class="eyebrow">WORLD EXPLORER</span>
+  <h1>خريطة عالم VELORA</h1>
+
+  <p class="lead">
+    استكشف المدن والمناطق في عالم VELORA.
+  </p>
+
+  <div class="glass map-placeholder">
+    <div class="empty-icon">⌖</div>
+    <h2>الخريطة قيد الربط</h2>
+    <p>
+      سيتم ربط خريطة BlueMap أو Dynmap
+      لعرض عالم ماينكرافت مباشرة.
+    </p>
+
+    <a class="btn btn-outline"
+       href="https://discord.gg/pv89H7QBm5"
+       target="_blank" rel="noopener">
+      اسأل الإدارة عن الخريطة
+    </a>
+  </div>
+
+</section>
+
+<section class="page wrap subpage" id="page-support">
+
+  <span class="eyebrow">HELP CENTER</span>
+  <h1>مركز الدعم الفني</h1>
+
+  <p class="lead">
+    فريق VELORA جاهز لمساعدتك عبر Discord.
+  </p>
+
+  <div class="glass support-card">
+    <div class="empty-icon">✉</div>
+    <h2>تحتاج مساعدة؟</h2>
+    <p>
+      افتح تذكرة في سيرفر Discord واشرح المشكلة.
+    </p>
+
+    <a class="btn btn-primary"
+       href="https://discord.gg/pv89H7QBm5"
+       target="_blank" rel="noopener">
+      فتح Discord ↗
+    </a>
+  </div>
+
+</section>
+
+<section class="page wrap subpage" id="page-news">
+
+  <span class="eyebrow">LATEST UPDATES</span>
+  <h1>الأخبار والإعلانات</h1>
+
+  <p class="lead">
+    تابع آخر أخبار وتحديثات VELORA.
+  </p>
+
+  <div class="glass empty-state">
+    <div class="empty-icon">▤</div>
+    <h2>لا توجد أخبار منشورة حالياً</h2>
+    <p>
+      ستظهر الإعلانات هنا بعد ربط لوحة الإدارة.
+    </p>
+  </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+
+  <div class="brand">
+    <span class="brand-mark">V</span>
+    <span>VELORA<small>NETWORK</small></span>
+  </div>
+
+  <p>© 2026 VELORA NETWORK. جميع الحقوق محفوظة.</p>
+
+  <a href="https://discord.gg/pv89H7QBm5"
+     target="_blank" rel="noopener">
+    Discord ↗
+  </a>
+
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
